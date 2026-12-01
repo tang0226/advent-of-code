@@ -1,0 +1,6 @@
+lines = list(line.split("   ") for line in open("2024/input1.txt").read().split("\n"))
+l1 = list(int(i[0]) for i in lines)
+l2 = list(int(i[1]) for i in lines)
+l1.sort()
+l2.sort()
+print(sum(i * l2.count(i) for i in l1))
